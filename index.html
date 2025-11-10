@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanaré · Conócenos</title>
+  <meta name="description" content="Clínica de Infusión Sanaré — Cotice con nosotros.">
+  <link rel="preload" as="image" href="assets/img/poster.jpg">
+  <style>
+    :root{
+      --salmon:#e5b7a5;
+      --shadow:0 10px 24px rgba(0,0,0,.25);
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0;height:100%;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,'Noto Sans';
+      background:#1a1411;color:var(--white);
+    }
+    .wrap{
+      min-height:100%;
+      display:grid;
+      place-items:center;
+      padding:clamp(12px, 2vw, 24px);
+      gap:10px;
+    }
+    .poster{
+      width:min(100%, 920px);
+      position:relative;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      background:#000;
+    }
+    .poster img{display:block;width:100%;height:auto}
+    /* Button placed lower in the white gap to avoid obstructing images */
+    .qr-cta{
+      position:absolute;
+      left:50%;
+      top:97.2%;
+      transform:translate(-50%,-50%);
+      display:inline-block;
+      padding:.7rem 1.05rem;
+      font-size:.98rem;
+      font-weight:800;
+      border-radius:999px;
+      text-decoration:none;
+      color:#1b1b1b;
+      background:var(--salmon);
+      box-shadow:var(--shadow);
+      border:0;
+      white-space:nowrap;
+      transition:transform .15s ease, box-shadow .15s ease, filter .2s ease;
+      z-index:2;
+    }
+    .qr-cta:hover{ transform:translate(-50%,-50%) translateY(-1px); box-shadow:0 14px 28px rgba(0,0,0,.35); filter:brightness(1.03) }
+    .qr-cta:active{ transform:translate(-50%,-50%) }
+    @media (max-width: 600px){
+      .qr-cta{ top:98%; padding:.62rem .92rem; font-size:.95rem; }
+    }
+    footer{ width:100%; text-align:center; opacity:.7; font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <figure class="poster" aria-label="Póster Sanaré 'Conócenos'">
+      <img src="assets/img/poster.jpg" alt="Clínica de Infusión Sanaré — Conócenos.">
+      <a class="qr-cta" href="https://soporteti-desing.github.io/Proxy-QR/" target="_blank" rel="noopener" aria-label="Abrir enlace del QR">
+        Ir al QR
+      </a>
+    </figure>
+    <footer>© 2025 Sanaré · Sitio de muestra</footer>
+  </main>
+</body>
+</html>
